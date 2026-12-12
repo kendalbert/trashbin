@@ -1,3 +1,3 @@
-# Trashbin
+# Minimal tldraw on CDNs
 
-Public throwaway code / tests / code examples to point to.
+Single ``index.html`` file to try tldraw.
